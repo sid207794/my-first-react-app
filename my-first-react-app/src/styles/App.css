@@ -1,0 +1,174 @@
+body {
+  font-family: Arial, sans-serif;
+  height: 100%;
+  margin: 0;
+  padding-bottom: 30px;
+  background-color: #fefefe;
+  color: white;
+  background-attachment: fixed;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bolder;
+  letter-spacing: 10px;
+  background-color: #137bb8;
+}
+
+.parent-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.resume-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.general,
+.education,
+.workExperience {
+  border: none;
+  padding: 20px 50px;
+  border-radius: 20px;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #137bb8;
+}
+
+.general:hover,
+.education:hover,
+.workExperience:hover {
+  box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.name-container,
+.email-container,
+.phone-container,
+.schoolName-container,
+.degree-container,
+.studySubject-container,
+.eduStart-container,
+.eduEnd-container,
+.workPosition-container,
+.company-container,
+.workStart-container,
+.workEnd-container {
+  margin-bottom: 15px;
+}
+
+.name-container input,
+.email-container input,
+.phone-container input,
+.schoolName-container input,
+.degree-container input,
+.studySubject-container input,
+.eduStart-container input,
+.eduEnd-container input,
+.workPosition-container input,
+.company-container input,
+.workStart-container input,
+.workEnd-container input {
+  width: 300px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: black;
+  color: white;
+  font-size: medium;
+}
+
+.name-container input::placeholder,
+.email-container input::placeholder,
+.phone-container input::placeholder,
+.schoolName-container input::placeholder,
+.degree-container input::placeholder,
+.studySubject-container input::placeholder,
+.eduStart-container input::placeholder,
+.eduEnd-container input::placeholder,
+.workStart-container input::placeholder,
+.workEnd-container input::placeholder,
+.workPosition-container input::placeholder,
+.company-container input::placeholder {
+  color: #aaa;
+  font-size: medium;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.preview {
+  display: flex;
+  flex-direction: column;
+  border: none;
+  padding: 20px 50px;
+  border-radius: 20px;
+  box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #252525;
+  width: 400px;
+}
+
+.preview-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.submit-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.submit-button button {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background-color: #252525;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.submit-button button:hover {
+  background-color: #fefefe;
+  color: black;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.edit-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 120px;
+}
+
+.edit-section button {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  background-color: #137bb8;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.edit-section button:hover {
+  background-color: #137bb890;
+  color: white;
+  box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.2);
+}
